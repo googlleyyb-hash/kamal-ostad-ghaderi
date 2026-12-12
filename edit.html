@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="اطلاعات صفحهٔ شخصی‌تان را وارد کنید." />
+    <title>ویرایش اطلاعات | صفحهٔ شخصی</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="editor.js" defer></script>
+  </head>
+  <body class="editor-page">
+    <header class="site-header">
+      <a class="wordmark" href="index.html">
+        <span class="wordmark-mark">ن</span>
+        <span>صفحهٔ شخصی<span class="wordmark-dot">.</span></span>
+      </a>
+      <a class="text-link" href="index.html">بازگشت به صفحه <span aria-hidden="true">←</span></a>
+    </header>
+
+    <main class="editor-wrap">
+      <p class="eyebrow"><span class="status-dot"></span> شخصی‌سازی صفحه</p>
+      <h1>اطلاعات خودتان را وارد کنید.</h1>
+      <p class="editor-intro">
+        این اطلاعات فقط در همین مرورگر ذخیره می‌شوند. هر زمان خواستید می‌توانید
+        دوباره این صفحه را باز کنید و آن‌ها را تغییر دهید.
+      </p>
+      <form id="profile-form">
+        <div class="form-grid">
+          <label>
+            نام و نام خانوادگی
+            <input name="name" autocomplete="name" placeholder="مثلاً: نازنین احمدی" required />
+          </label>
+          <label>
+            عنوان شغلی یا تخصص
+            <input name="title" placeholder="مثلاً: طراح تجربهٔ کاربری" required />
+          </label>
+          <label>
+            شهر محل زندگی
+            <input name="city" autocomplete="address-level2" placeholder="مثلاً: تهران" />
+          </label>
+          <label>
+            ایمیل
+            <input name="email" type="email" autocomplete="email" placeholder="you@example.com" />
+          </label>
+          <label>
+            لینک یوتیوب
+            <input name="youtube" type="url" placeholder="https://www.youtube.com/@..." />
+          </label>
+          <label>
+            لینک آپارات
+            <input name="aparat" type="url" placeholder="https://www.aparat.com/..." />
+          </label>
+          <label class="form-wide">
+            معرفی کوتاه
+            <textarea name="intro" rows="3" placeholder="در یکی دو جمله بگویید چه می‌کنید و به چه چیزی علاقه دارید."></textarea>
+          </label>
+          <label class="form-wide">
+            داستان و بیوگرافی
+            <textarea name="about" rows="4" placeholder="از مسیر، تجربه‌ها و علاقه‌مندی‌هایتان بنویسید."></textarea>
+          </label>
+          <label class="form-wide">
+            جملهٔ کوتاه دربارهٔ خودتان
+            <input name="aboutLede" placeholder="مثلاً: با کنجکاوی و خلاقیت مسئله‌ها را حل می‌کنم." />
+          </label>
+          <label>
+            لینک لینکدین
+            <input name="linkedin" type="url" placeholder="https://www.linkedin.com/in/..." />
+          </label>
+          <label>
+            لینک اینستاگرام
+            <input name="instagram" type="url" placeholder="https://www.instagram.com/..." />
+          </label>
+          <label class="form-wide">
+            لینک گیت‌هاب
+            <input name="github" type="url" placeholder="https://github.com/..." />
+          </label>
+        </div>
+        <div class="form-actions">
+          <button class="button button-primary" type="submit">ذخیره و دیدن صفحه <span aria-hidden="true">↙</span></button>
+          <a class="text-link" href="index.html">فعلاً بدون ذخیره برگردم</a>
+        </div>
+      </form>
+    </main>
+    <footer class="site-footer">
+      <a class="wordmark" href="index.html"><span class="wordmark-mark">ن</span><span>صفحهٔ شخصی<span class="wordmark-dot">.</span></span></a>
+      <span>اطلاعات این فرم از مرورگر شما خارج نمی‌شوند.</span>
+    </footer>
+  </body>
+</html>
